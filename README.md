@@ -90,6 +90,13 @@ Desenvolver um sistema embarcado capaz de realizar monitoramento de temperatura 
 - I2C Communication | Comunicação I2C
 - STM32CubeIDE
 
+---
+## 
+
+Autor : Roberto L. Stefan - Engenheiro Eletricista
+Author : Roberto L. Stefan - Electrical Enginner
+
+
 
 
 
