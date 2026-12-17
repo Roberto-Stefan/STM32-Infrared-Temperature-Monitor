@@ -91,9 +91,7 @@ Desenvolver um sistema embarcado capaz de realizar monitoramento de temperatura 
 - STM32CubeIDE
 
 ---
-## 
-
-Autor : Roberto L. Stefan - Engenheiro Eletricista
+## Autor : Roberto L. Stefan - Engenheiro Eletricista
 Author : Roberto L. Stefan - Electrical Enginner
 
 
